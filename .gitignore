@@ -1,0 +1,36 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Backup files
+*_backup.py
+frontend_backup*/
+*.bak
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Generated hardware reports
+hardwareiq-report*.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing cache
+.pytest_cache/
+.coverage

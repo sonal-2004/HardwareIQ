@@ -354,3 +354,25 @@ AI Engineering Assignment — Problem 2
 - Python
 - Linux system utilities
 - Asama.ai assignment reference materials
+
+## Project Screenshots
+
+### 1. HardwareIQ Homepage
+
+![Homepage](screenshots/homepage.png)
+
+### 2. CPU, RAM and Storage Information
+
+![Hardware Information](screenshots/hardware-information.png)
+
+### 3. Security Validation
+
+![Security Validation](screenshots/security-validation.png)
+
+### 4. Hardware Inspection Report
+
+![Hardware Report](screenshots/hardware-report.png)
+
+### 5. Automated Test Results
+
+![Test Results](screenshots/test-results.png)
